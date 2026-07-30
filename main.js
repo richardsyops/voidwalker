@@ -48,3 +48,4 @@ if (sendBtn) {
     document.getElementById('message').value = '';
   });
 }
+alert("This is a portfolio website created by Dauntlessdd667. All the content, design, and code are original and created by me. Please do not copy or use any part of this website without my permission. Thank you for respecting my work!");
