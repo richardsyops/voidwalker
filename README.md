@@ -1,43 +1,48 @@
-# Void-Walker Website
+# Void-Walker — Personal Portfolio Website
 
-A multi-page personal website exploring a dark, futuristic visual direction with a responsive navigation system and separate pages for profile information, skills, projects and services.
+A multi-page personal portfolio built with HTML, CSS and vanilla JavaScript. It presents selected software projects, development skills, design work and ways to connect.
 
 ## Pages
 
-- Home
-- About
-- Skills
-- Projects
-- Services
-- Contact
+- `index.html` — overview and introduction.
+- `about.html` — background and current learning focus.
+- `skills.html` — technologies and creative capabilities.
+- `projects.html` — selected projects with direct repository links.
+- `services.html` — areas of work and capability.
+- `contact.html` — public GitHub contact route.
 
-## Technology
+## Improvements in this branch
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Fonts
-
-The site is a static front-end project. It does not require a framework or build process.
+- Fixed the broken JavaScript path used by all pages.
+- Replaced the clickable menu container with an accessible button and expanded-state handling.
+- Added Escape-key and navigation-link close behaviour.
+- Removed the blocking page-load alert.
+- Removed a fake email address and a form that claimed to send messages without a backend.
+- Replaced placeholder project links with current repository links and honest project-status descriptions.
+- Removed unsupported numerical skill ratings and project/experience metrics.
+- Updated education and current-focus copy.
 
 ## Run locally
 
-1. Clone the repository.
-2. Open a terminal in the project directory.
-3. Start a local server:
+From the repository root:
 
-   ```bash
-   python -m http.server 8000
-   ```
+```bash
+python3 -m http.server 8000
+```
 
-4. Open [http://localhost:8000](http://localhost:8000).
+Open `http://localhost:8000`.
 
-## Notes
+## Quality check
 
-- The project began as an earlier personal website, so review the profile text and project details before treating them as current information.
-- Some project cards still contain placeholder links. Those links should be replaced with real project pages or removed.
-- This repository is a front-end demonstration; the contact page should not be assumed to have a working message-processing backend.
+The GitHub Actions workflow checks JavaScript syntax and verifies local HTML links, script/style references and page titles.
+
+## Limitations
+
+- This is a static portfolio; there is no backend or message-processing service.
+- Contact currently links to the public GitHub profile. No direct email address is configured.
+- Project statuses should be reviewed as work progresses. Do not describe experimental projects as production services.
+- Browser testing, keyboard review and mobile QA are still required.
 
 ## License
 
-No license has been specified in this repository. Ask the repository owner before reusing or redistributing the code.
+No license has been selected. All rights reserved by the repository owner unless a license is added.
