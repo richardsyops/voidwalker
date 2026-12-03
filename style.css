@@ -449,3 +449,9 @@ ul { list-style: none; }
 }
 
 .skill-level { display: inline-block; margin-top: .7rem; color: var(--text-muted); font-family: var(--font-display); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
+
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
