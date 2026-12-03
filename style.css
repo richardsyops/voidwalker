@@ -444,3 +444,12 @@ ul { list-style: none; }
 
   .hero { padding: 5rem 5% 3rem; }
 }
+
+
+/* Accessibility and honest skill labels */
+.skill-level { color: var(--text-muted); font-size: .78rem; }
+.hamburger { border: 0; background: transparent; padding: 6px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
