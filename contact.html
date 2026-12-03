@@ -1,65 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Void-Walker</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <meta name="description" content="Contact Void-Walker through GitHub for project discussions and collaboration.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <nav class="navbar">
     <div class="nav-logo">VW<span class="dot">.</span></div>
     <ul class="nav-links" id="site-navigation" aria-label="Primary navigation">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="skills.html">Skills</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html" class="active">Contact</a></li>
     </ul>
-    <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
   </nav>
-  <section class="page-hero">
-    <p class="page-tag">Let's Work Together</p>
-    <h1>Get In <span class="accent">Touch</span></h1>
-  </section>
-  <section class="contact-section">
-    <div class="contact-info">
-      <p class="contact-intro">Have a project in mind? Want to collaborate? Or just want to say hi? My inbox is always open.</p>
-      <div class="contact-links">
-        <a href="mailto:kongd6428@email.com" class="contact-item">
-          <span class="contact-icon">✉</span>
-          <span>kongd6428@email.com</span>
-        </a>
-        <a href="https://github.com/Dauntlessdd667" target="_blank" class="contact-item">
-          <span class="contact-icon">⬡</span>
-          <span>github.com/Dauntlessdd667</span>
-        </a>
+  <main>
+    <section class="page-hero"><p class="page-tag">Let's Connect</p><h1>Get In <span class="accent">Touch</span></h1></section>
+    <section class="contact-section">
+      <div class="contact-info">
+        <p class="contact-intro">Have a project idea, a useful question, or an opportunity to discuss? GitHub is the public contact route currently configured for this portfolio.</p>
+        <div class="contact-links">
+          <a href="https://github.com/richardsyops" class="contact-item" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">⬡</span><span>github.com/richardsyops</span>
+          </a>
+        </div>
+        <p class="contact-intro">A direct email address or message-processing service has not been configured. This page does not collect or send form submissions.</p>
       </div>
-    </div>
-    <div class="contact-form">
-      <div class="form-group">
-        <label for="name">Name</label>
-        <input type="text" id="name" placeholder="Your name" />
+      <div class="contact-form">
+        <p class="page-tag">CONTACT STATUS</p>
+        <h2>Open to thoughtful conversations.</h2>
+        <p>Use the GitHub profile link to start a discussion. A real contact form can be connected later when a verified inbox and backend service are configured.</p>
+        <a href="https://github.com/richardsyops" target="_blank" rel="noopener noreferrer" class="btn-primary">Open GitHub ↗</a>
       </div>
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" placeholder="your@email.com" />
-      </div>
-      <div class="form-group">
-        <label for="message">Message</label>
-        <textarea id="message" rows="5" placeholder="Tell me about your project..."></textarea>
-      </div>
-      <button class="btn-primary" id="send-btn">Send Message</button>
-      <p class="form-note" id="form-note"></p>
-    </div>
-  </section>
-  <footer class="footer">
-    <p>© 2026 Void-Walker. Built with intention.</p>
-  </footer>
-  <script src="main.js"></script>
+    </section>
+  </main>
+  <footer class="footer"><p>© <span data-current-year>2026</span> Void-Walker. Built with intention.</p></footer>
+  <script src="main.js" defer></script>
 </body>
 </html>
