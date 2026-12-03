@@ -28,7 +28,9 @@ const revealElements = document.querySelectorAll(
   ".skill-card, .project-card, .service-card, .stat-item, .about-text, .about-details",
 );
 
-if ("IntersectionObserver" in window) {
+const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+
+if ("IntersectionObserver" in window && !reduceMotion) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
