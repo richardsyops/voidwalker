@@ -19,7 +19,7 @@ A multi-page personal portfolio built with HTML, CSS and vanilla JavaScript. It 
 - Removed the blocking page-load alert.
 - Removed a fake email address and a form that claimed to send messages without a backend.
 - Replaced placeholder project links with current repository links and honest project-status descriptions.
-- Verified the Family Tracker, JAMB CBT, Multi-LLM and Nkiru's Kitchen repository URLs.
+- Verified the JAMB CBT, Multi-LLM and Nkiru's Kitchen repository URLs.
 - Added current Python, Firebase, FastAPI and SQLite work to the skills page.
 - Added reduced-motion and keyboard-focus support.
 - Removed unsupported numerical skill ratings and project/experience metrics.
