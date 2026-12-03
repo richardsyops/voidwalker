@@ -33,6 +33,16 @@ for (const required of ["main.js","style.css"]) {
   try { await access(path.join(root,required)); }
   catch { errors.push(`missing required file ${required}`); }
 }
+const projectPage = await readFile(path.join(root, "projects.html"), "utf8");
+for (const url of [
+  "https://github.com/Team-Daredevil/Family-location-tracker-",
+  "https://github.com/richardsyops/jamb-cbt-practice",
+  "https://github.com/richardsyops/Multi-LLM-Unified-Workspace",
+  "https://github.com/richardsyops/Nkiru-s-Kitchen"
+]) {
+  if (!projectPage.includes(url)) errors.push("missing verified project link: " + url);
+}
+
 if (errors.length) {
   console.error(errors.map(error => `- ${error}`).join("\n"));
   process.exit(1);
