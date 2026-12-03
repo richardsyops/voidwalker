@@ -1,43 +1,49 @@
 # Void-Walker Website
 
-A multi-page personal website exploring a dark, futuristic visual direction with a responsive navigation system and separate pages for profile information, skills, projects and services.
+A multi-page personal portfolio concept with a dark, futuristic visual direction. It uses plain HTML, CSS and JavaScript, with no framework or build step.
 
 ## Pages
 
-- Home
-- About
-- Skills
-- Projects
-- Services
-- Contact
+- Home — introduction and selected highlights
+- About — profile and background
+- Skills — tools and capabilities
+- Projects — selected work
+- Services — service overview
+- Contact — public GitHub contact route
+
+## Improvements in this branch
+
+- Keyboard-operable mobile navigation with expanded-state announcements
+- Visible keyboard focus styles
+- Reduced-motion support
+- Responsive refinements for smaller screens
+- Scroll reveal effects that respect reduced-motion preferences
+- Removed the intrusive page-load alert
+- Replaced the simulated contact-form success message with an honest contact route
+
+## Run locally
+
+```bash
+python -m http.server 8000
+```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+## Review before publishing
+
+- Verify every project description and external link.
+- Replace any outdated profile details or unsupported skill-level claims.
+- Confirm the displayed email address and contact channels before use.
+- Check all pages on mobile and desktop.
+- The contact route opens a public GitHub profile; there is no message-processing backend.
 
 ## Technology
 
 - HTML5
 - CSS3
-- JavaScript
+- Vanilla JavaScript
 - Google Fonts
-
-The site is a static front-end project. It does not require a framework or build process.
-
-## Run locally
-
-1. Clone the repository.
-2. Open a terminal in the project directory.
-3. Start a local server:
-
-   ```bash
-   python -m http.server 8000
-   ```
-
-4. Open [http://localhost:8000](http://localhost:8000).
-
-## Notes
-
-- The project began as an earlier personal website, so review the profile text and project details before treating them as current information.
-- Some project cards still contain placeholder links. Those links should be replaced with real project pages or removed.
-- This repository is a front-end demonstration; the contact page should not be assumed to have a working message-processing backend.
 
 ## License
 
-No license has been specified in this repository. Ask the repository owner before reusing or redistributing the code.
+No license has been specified. Ask the repository owner before reusing or redistributing the code.
