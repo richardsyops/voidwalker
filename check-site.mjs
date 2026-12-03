@@ -35,7 +35,6 @@ for (const required of ["main.js","style.css"]) {
 }
 const projectPage = await readFile(path.join(root, "projects.html"), "utf8");
 for (const url of [
-  "https://github.com/Team-Daredevil/Family-location-tracker-",
   "https://github.com/richardsyops/jamb-cbt-practice",
   "https://github.com/richardsyops/Multi-LLM-Unified-Workspace",
   "https://github.com/richardsyops/Nkiru-s-Kitchen"
