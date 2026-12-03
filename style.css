@@ -64,6 +64,9 @@ ul { list-style: none; }
   flex-direction: column;
   gap: 5px;
   cursor: pointer;
+  border: 0;
+  padding: 6px;
+  background: transparent;
 }
 .hamburger span {
   display: block;
@@ -444,3 +447,5 @@ ul { list-style: none; }
 
   .hero { padding: 5rem 5% 3rem; }
 }
+
+.skill-level { display: inline-block; margin-top: .7rem; color: var(--text-muted); font-family: var(--font-display); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
