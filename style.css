@@ -444,3 +444,28 @@ ul { list-style: none; }
 
   .hero { padding: 5rem 5% 3rem; }
 }
+
+
+/* Portfolio quality and accessibility refinements */
+.hamburger { border: 0; background: transparent; padding: 0.5rem; }
+.hamburger:focus-visible, .nav-links a:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.45s ease, transform 0.45s ease; }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (max-width: 768px) {
+  .navbar { padding: 0.9rem 5%; }
+  .nav-links { top: 100%; }
+  .hero { min-height: auto; padding-top: 5rem; padding-bottom: 4rem; }
+  .hero-title { overflow-wrap: anywhere; }
+  .stats { align-items: flex-start; }
+  .stat-item { flex: 1 1 120px; }
+  .projects-grid, .services-grid, .skills-grid { grid-template-columns: 1fr; }
+  .services-cta { padding: 2rem 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
