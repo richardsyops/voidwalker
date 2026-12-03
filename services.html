@@ -10,7 +10,7 @@
 <body>
   <nav class="navbar">
     <div class="nav-logo">VW<span class="dot">.</span></div>
-    <ul class="nav-links">
+    <ul class="nav-links" id="site-navigation" aria-label="Primary navigation">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="skills.html">Skills</a></li>
@@ -18,9 +18,9 @@
       <li><a href="services.html" class="active">Services</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <div class="hamburger" id="hamburger">
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </nav>
   <section class="page-hero">
     <p class="page-tag">What I Offer</p>
@@ -67,6 +67,6 @@
   <footer class="footer">
     <p>© 2026 Void-Walker. Built with intention.</p>
   </footer>
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
