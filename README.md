@@ -1,9 +1,8 @@
 # Void-Walker Website
 
-A multi-page personal website exploring a dark, futuristic visual direction with a responsive navigation system and separate pages for profile information, skills, projects and services.
+A multi-page, dark-futuristic front-end portfolio experiment. The site uses plain HTML, CSS and JavaScript.
 
 ## Pages
-
 - Home
 - About
 - Skills
@@ -11,33 +10,27 @@ A multi-page personal website exploring a dark, futuristic visual direction with
 - Services
 - Contact
 
-## Technology
+## Current project links
+- [Family Location Tracker](https://github.com/Team-Daredevil/Family-location-tracker-)
+- [JAMB CBT Practice Simulator](https://github.com/richardsyops/jamb-cbt-practice)
+- [Multi-LLM Unified Workspace](https://github.com/richardsyops/Multi-LLM-Unified-Workspace)
+- [Nkiru's Kitchen](https://github.com/richardsyops/Nkiru-s-Kitchen)
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Fonts
-
-The site is a static front-end project. It does not require a framework or build process.
+## Improvements in this branch
+- Correct the JavaScript path so the mobile navigation works.
+- Remove the blocking copyright alert.
+- Remove fake project links and outdated project claims.
+- Replace the non-functional contact form and invalid email address with verified GitHub and portfolio links.
+- Replace unsupported skill percentages with plain experience labels.
+- Add keyboard focus and reduced-motion support.
 
 ## Run locally
+```bash
+python3 -m http.server 8000
+```
+Open http://localhost:8000.
 
-1. Clone the repository.
-2. Open a terminal in the project directory.
-3. Start a local server:
+## Scope and limitations
+This is a static portfolio experiment. It does not include a contact backend, form submission, authentication or a build system. Project status descriptions should be read as development snapshots, not claims of production readiness.
 
-   ```bash
-   python -m http.server 8000
-   ```
-
-4. Open [http://localhost:8000](http://localhost:8000).
-
-## Notes
-
-- The project began as an earlier personal website, so review the profile text and project details before treating them as current information.
-- Some project cards still contain placeholder links. Those links should be replaced with real project pages or removed.
-- This repository is a front-end demonstration; the contact page should not be assumed to have a working message-processing backend.
-
-## License
-
-No license has been specified in this repository. Ask the repository owner before reusing or redistributing the code.
+No license has been specified. Ask the repository owner before reusing or redistributing the code.
