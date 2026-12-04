@@ -10,7 +10,7 @@
 <body>
   <nav class="navbar">
     <div class="nav-logo">VW<span class="dot">.</span></div>
-    <ul class="nav-links">
+    <ul class="nav-links" id="site-navigation" aria-label="Primary navigation">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="skills.html">Skills</a></li>
@@ -18,9 +18,9 @@
       <li><a href="services.html" class="active">Services</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <div class="hamburger" id="hamburger">
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </nav>
   <section class="page-hero">
     <p class="page-tag">What I Offer</p>
@@ -31,32 +31,32 @@
       <div class="service-card">
         <div class="service-num">01</div>
         <h3 class="service-title">Web Development</h3>
-        <p class="service-desc">Clean, responsive websites built with HTML, CSS, and JavaScript. Fast, accessible, and deployed live.</p>
+        <p class="service-desc">Responsive static websites and front-end prototypes. Backend features are scoped to what can be implemented and tested properly.</p>
       </div>
       <div class="service-card">
         <div class="service-num">02</div>
         <h3 class="service-title">Graphic Design</h3>
-        <p class="service-desc">Logos, letterheads, flyers, banners, and brand identity design for organizations and businesses.</p>
+        <p class="service-desc">Flyers, banners, letterheads and practical visual materials for organizations and small businesses.</p>
       </div>
       <div class="service-card">
         <div class="service-num">03</div>
         <h3 class="service-title">Document Design</h3>
-        <p class="service-desc">Professionally formatted documents, reports, presentations, and templates that look polished and print-ready.</p>
+        <p class="service-desc">Clear document layouts, reports, presentations and reusable templates.</p>
       </div>
       <div class="service-card">
         <div class="service-num">04</div>
         <h3 class="service-title">Media & Streaming</h3>
-        <p class="service-desc">Setup and management of live streaming and church/event media production.</p>
+        <p class="service-desc">Basic multi-device streaming setup and practical media support for church or community events.</p>
       </div>
       <div class="service-card">
         <div class="service-num">05</div>
         <h3 class="service-title">Digital Consulting</h3>
-        <p class="service-desc">Helping individuals and small organizations figure out their digital presence — from tools to deployment.</p>
+        <p class="service-desc">Helping small teams choose suitable digital tools and improve simple workflows.</p>
       </div>
       <div class="service-card">
         <div class="service-num">06</div>
         <h3 class="service-title">Content Creation</h3>
-        <p class="service-desc">Faceless digital content strategy and production — built to educate, grow, and convert.</p>
+        <p class="service-desc">Content planning and production experiments focused on useful, consistent communication.</p>
       </div>
     </div>
     <div class="services-cta">
@@ -67,6 +67,6 @@
   <footer class="footer">
     <p>© 2026 Void-Walker. Built with intention.</p>
   </footer>
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
