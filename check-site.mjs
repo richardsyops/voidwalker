@@ -21,7 +21,7 @@ for (const file of pages) {
   const relative = path.relative(root, file);
   if (!/<title>[^<]+<\/title>/i.test(html)) errors.push(`${relative}: missing page title`);
   if (!/<html[^>]+lang=["']en["']/i.test(html)) errors.push(`${relative}: missing document language`);
-  const description = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i);
+  const description = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i);
   if (!description || description[1].trim().length < 40) errors.push(`${relative}: missing or too-short meta description`);
   for (const image of html.matchAll(/<img\b[^>]*>/gi)) {
     if (!/\balt=["'][^"']*["']/i.test(image[0])) errors.push(`${relative}: image is missing an alt attribute`);
