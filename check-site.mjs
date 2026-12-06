@@ -20,6 +20,15 @@ for (const file of pages) {
   const html = await readFile(file, "utf8");
   const relative = path.relative(root, file);
   if (!/<title>[^<]+<\/title>/i.test(html)) errors.push(`${relative}: missing page title`);
+  if (!/<html[^>]+lang=["']en["']/i.test(html)) errors.push(`${relative}: missing document language`);
+  const description = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i);
+  if (!description || description[1].trim().length < 40) errors.push(`${relative}: missing or too-short meta description`);
+  for (const image of html.matchAll(/<img\b[^>]*>/gi)) {
+    if (!/\balt=["'][^"']*["']/i.test(image[0])) errors.push(`${relative}: image is missing an alt attribute`);
+  }
+  for (const link of html.matchAll(/<a\b[^>]*target=["']_blank["'][^>]*>/gi)) {
+    if (!/\brel=["'][^"']*noopener[^"']*["']/i.test(link[0])) errors.push(`${relative}: new-tab link is missing rel=noopener`);
+  }
   for (const match of html.matchAll(/\b(?:href|src)=["']([^"'#]+)["']/gi)) {
     const ref = match[1].trim();
     if (!ref || /^(?:https?:|mailto:|tel:|data:|javascript:|\/\/)/i.test(ref)) continue;
