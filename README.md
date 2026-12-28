@@ -37,7 +37,7 @@ Open `http://localhost:8000`.
 
 ## Quality check
 
-The GitHub Actions workflow checks JavaScript syntax and verifies local HTML links, script/style references and page titles.
+The GitHub Actions workflow checks JavaScript syntax, local HTML references, document language, page titles, useful meta descriptions, image alt attributes and `noopener` on links opened in new tabs.
 
 ## Limitations
 
